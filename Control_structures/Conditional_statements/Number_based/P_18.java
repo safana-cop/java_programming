@@ -8,7 +8,7 @@ class Main {
     System.out.println("Single digit");
     else if(a>=10 && a<=99)
     System.out.println("Two digit");
-    else if(a>100 && a<=999)
+    else if(a>=100 && a<=999)
     System.out.println("Three digit");
     else
      System.out.println("Invalid");    
